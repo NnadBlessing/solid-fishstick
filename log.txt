@@ -4,3 +4,4 @@
 2024-01-02 21:21 - tidy up
 2024-01-04 17:44 - optimize flow
 2024-01-04 15:49 - wip
+2024-01-04 18:36 - restructure code
