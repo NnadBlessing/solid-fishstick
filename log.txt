@@ -43,3 +43,4 @@
 2024-01-26 10:34 - revise notes
 2024-01-26 08:59 - revise notes
 2024-01-29 08:55 - optimize flow
+2024-01-29 10:23 - restructure code
