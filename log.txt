@@ -152,3 +152,4 @@
 2024-04-18 19:23 - review changes
 2024-04-18 17:02 - restructure code
 2024-04-18 13:55 - improve readability
+2024-04-19 10:19 - add notes
