@@ -348,3 +348,4 @@
 2024-09-13 08:35 - fix bug
 2024-09-13 17:41 - revise notes
 2024-09-13 11:41 - tweak styles
+2024-09-14 11:15 - update readme
