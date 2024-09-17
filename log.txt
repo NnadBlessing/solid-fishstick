@@ -350,3 +350,4 @@
 2024-09-13 11:41 - tweak styles
 2024-09-14 11:15 - update readme
 2024-09-14 14:41 - refactor logic
+2024-09-17 16:38 - fix typo
