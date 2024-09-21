@@ -359,3 +359,4 @@
 2024-09-18 09:21 - update docs
 2024-09-18 17:39 - refactor logic
 2024-09-20 20:29 - cleanup
+2024-09-21 08:34 - revise notes
