@@ -375,3 +375,4 @@
 2024-09-27 09:16 - update readme
 2024-09-27 09:00 - fix typo
 2024-09-27 17:56 - revise notes
+2024-09-30 14:33 - revise notes
