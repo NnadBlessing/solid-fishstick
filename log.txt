@@ -420,3 +420,4 @@
 2024-10-25 21:11 - cleanup
 2024-10-25 16:37 - progress
 2024-10-28 22:48 - revise notes
+2024-10-28 16:41 - restructure code
