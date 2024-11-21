@@ -450,3 +450,4 @@
 2024-11-19 17:29 - revise notes
 2024-11-20 21:04 - cleanup
 2024-11-20 16:00 - minor changes
+2024-11-21 12:14 - refactor logic
