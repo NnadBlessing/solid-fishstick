@@ -480,3 +480,4 @@
 2024-12-11 08:02 - restructure code
 2024-12-11 08:28 - add notes
 2024-12-11 20:13 - fix typo
+2024-12-12 12:32 - refactor logic
