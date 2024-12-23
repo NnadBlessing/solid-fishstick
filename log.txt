@@ -498,3 +498,4 @@
 2024-12-20 19:34 - minor changes
 2024-12-22 12:28 - improve readability
 2024-12-23 09:01 - revise notes
+2024-12-23 13:40 - refactor logic
