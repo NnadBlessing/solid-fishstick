@@ -535,3 +535,4 @@
 2025-01-20 17:55 - update docs
 2025-01-20 13:56 - cleanup
 2025-01-21 08:19 - add notes
+2025-01-21 09:52 - restructure code
