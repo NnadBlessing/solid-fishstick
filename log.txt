@@ -612,3 +612,4 @@
 2025-03-07 11:02 - restructure code
 2025-03-12 10:02 - wip
 2025-03-12 20:56 - update readme
+2025-03-20 21:14 - fix typo
