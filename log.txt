@@ -635,3 +635,4 @@
 2025-04-04 08:59 - update readme
 2025-04-08 10:21 - improve readability
 2025-04-08 14:30 - add notes
+2025-04-08 11:38 - restructure code
