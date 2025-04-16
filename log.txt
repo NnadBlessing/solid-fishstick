@@ -645,3 +645,4 @@
 2025-04-11 11:29 - restructure code
 2025-04-14 11:39 - cleanup
 2025-04-14 08:33 - optimize flow
+2025-04-16 09:19 - add notes
