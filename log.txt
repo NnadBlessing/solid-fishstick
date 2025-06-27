@@ -746,3 +746,4 @@
 2025-06-26 11:45 - optimize flow
 2025-06-26 21:06 - fix bug
 2025-06-26 12:27 - revise notes
+2025-06-27 09:42 - restructure code
