@@ -811,3 +811,4 @@
 2025-08-05 09:06 - fix bug
 2025-08-06 13:12 - revise notes
 2025-08-06 10:19 - update readme
+2025-08-08 08:27 - add notes
