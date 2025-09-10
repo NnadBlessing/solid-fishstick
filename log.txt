@@ -852,3 +852,4 @@
 2025-09-08 08:00 - fix bug
 2025-09-10 17:47 - tweak styles
 2025-09-10 10:23 - optimize flow
+2025-09-10 16:07 - add notes
