@@ -878,3 +878,4 @@
 2025-10-02 22:44 - optimize flow
 2025-10-05 16:55 - fix typo
 2025-10-05 08:19 - add comments
+2025-10-06 18:02 - revise notes
