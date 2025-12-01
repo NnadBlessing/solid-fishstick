@@ -974,3 +974,4 @@
 2025-11-27 10:48 - fix typo
 2025-11-30 09:06 - add notes
 2025-12-01 09:56 - add comments
+2025-12-01 09:05 - optimize flow
