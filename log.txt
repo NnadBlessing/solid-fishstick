@@ -1088,3 +1088,4 @@
 2026-02-25 21:32 - update readme
 2026-02-25 22:10 - fix typo
 2026-02-25 21:06 - cleanup
+2026-02-25 20:29 - refactor logic
