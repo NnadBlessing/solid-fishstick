@@ -1191,3 +1191,4 @@
 2026-05-05 19:27 - fix typo
 2026-05-06 11:55 - update readme
 2026-05-07 21:10 - wip
+2026-05-07 20:55 - improve readability
